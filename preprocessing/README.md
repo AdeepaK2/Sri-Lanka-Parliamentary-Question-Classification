@@ -1,11 +1,13 @@
 # Preprocessing
 
-Prepares `data/questions_clean.csv` for the models. Needs `pandas` and `scikit-learn`.
+Prepares `data/questions_clean.csv` for the models. Needs `pandas`, `scipy` and `scikit-learn`.
 
 | File | What it does |
 | --- | --- |
 | `split.py` | Writes `data/train.csv` (about 80%) and `data/test.csv` (about 20%) |
 | `features.py` | Builds the TF-IDF features and joins them to a classifier |
+
+Near-identical questions share a `split_group` and always stay in the same set. A test question with a near copy in the training set is moved to the training set.
 
 Run the split from the project root:
 
