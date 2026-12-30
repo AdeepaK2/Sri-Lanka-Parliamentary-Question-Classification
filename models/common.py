@@ -1,5 +1,4 @@
 """Small helpers used by the tuning, training and evaluation scripts."""
-import hashlib
 import json
 
 import numpy as np
@@ -8,7 +7,7 @@ from sklearn.model_selection import StratifiedGroupKFold
 
 from models import config as c
 from models.gaussian_process import GaussianProcessTextClassifier
-from preprocessing.split import DATA, GROUP, LABEL, TEXT, load
+from preprocessing.split import GROUP, LABEL, TEXT, load
 
 
 def load_xy(name):
@@ -43,11 +42,6 @@ def calibration_error(proba, correct, bins=10):
     which = np.minimum((sure * bins).astype(int), bins - 1)
     return float(sum((which == b).mean() * abs(correct[which == b].mean() - sure[which == b].mean())
                      for b in np.unique(which)))
-
-
-def file_hash(name):
-    """SHA-256 of a data file. Line endings are ignored because Git on Windows changes them."""
-    return hashlib.sha256((DATA / f"{name}.csv").read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def save_json(path, content):

@@ -19,16 +19,9 @@ from preprocessing.features import build_pipeline
 class XGBoostTextClassifier(ClassifierMixin, BaseEstimator):
     """XGBoost with text labels and balanced classes. XGBoost itself only accepts labels 0, 1, 2, ..."""
 
-    def __init__(self, n_estimators=300, learning_rate=0.1, max_depth=6, random_state=SEED):
-        self.n_estimators = n_estimators
-        self.learning_rate = learning_rate
-        self.max_depth = max_depth
-        self.random_state = random_state
-
     def fit(self, X, y):
         self.classes_, codes = np.unique(y, return_inverse=True)
-        self.model_ = XGBClassifier(n_estimators=self.n_estimators, learning_rate=self.learning_rate, max_depth=self.max_depth,
-                                    subsample=0.8, colsample_bytree=0.5, tree_method="hist", random_state=self.random_state)
+        self.model_ = XGBClassifier(n_estimators=300, learning_rate=0.1, max_depth=6, subsample=0.8, colsample_bytree=0.5, random_state=SEED)
         self.model_.fit(X, codes, sample_weight=compute_sample_weight("balanced", codes))
         return self
 
