@@ -1,0 +1,12 @@
+class,precision,recall,f1-score,support
+"Culture, sport and social welfare",0.7568,0.6667,0.7089,42.0
+Finance and economy,0.7018,0.7843,0.7407,102.0
+Local government and public administration,0.8,0.7273,0.7619,55.0
+"Agriculture, land and fisheries",0.7589,0.8416,0.7981,101.0
+Energy and environment,0.8276,0.7869,0.8067,61.0
+"Housing, water and urban development",0.8462,0.8049,0.825,41.0
+"Justice, law and security",0.7925,0.875,0.8317,48.0
+Transport and highways,0.8824,0.7895,0.8333,57.0
+Health,0.9,0.8182,0.8571,33.0
+Education,0.9125,0.8588,0.8848,85.0
+Foreign affairs and employment,0.9231,0.96,0.9412,25.0

@@ -1,0 +1,9 @@
+model,macro_f1,accuracy,macro_f1_low,macro_f1_high,gp_gain_low,gp_gain_high
+Majority class,0.0245,0.1554,0.0203,0.0288,0.7209,0.8211
+Decision tree,0.6036,0.5815,0.5208,0.6439,0.1684,0.278
+Multinomial Naive Bayes,0.6148,0.6492,0.5732,0.693,0.0934,0.2393
+Random forest,0.7397,0.7031,0.6538,0.7715,0.0477,0.1372
+XGBoost,0.7466,0.7369,0.6711,0.7804,0.0412,0.1148
+Logistic regression,0.7887,0.7815,0.7118,0.8195,0.0071,0.0689
+Linear SVM,0.8025,0.7985,0.7254,0.832,-0.0084,0.0526
+Gaussian Process,0.8172,0.8077,0.7464,0.8443,0.0,0.0
