@@ -1,0 +1,10 @@
+{
+  "Macro F1": 0.8172,
+  "Accuracy": 0.8077,
+  "Matthews correlation": 0.7845,
+  "Cohen's kappa": 0.784,
+  "Right area in the top 3": 0.96,
+  "Share marked sure": 0.7308,
+  "Accuracy when sure": 0.9011,
+  "Accuracy when unsure": 0.5543
+}

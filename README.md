@@ -11,6 +11,7 @@ Predicts which ministry area a Sri Lankan parliamentary question belongs to, usi
 | `data-scraping/` | Scripts that collected and cleaned the questions |
 | `data/` | The clean dataset, and the training and test sets |
 | `notebooks/` | One notebook for each step |
+| `models/` | The Gaussian Process code, the saved model, `predict.py` for the app, and all results |
 | `reports/figures/` | Charts made by the notebooks |
 
 ## Notebooks
@@ -19,6 +20,23 @@ Predicts which ministry area a Sri Lankan parliamentary question belongs to, usi
 | --- | --- |
 | `01_data_exploration.ipynb` | Class sizes, question lengths, typical words, overlap between areas |
 | `02_preprocessing.ipynb` | Train/test split without near copies, and TF-IDF features |
+| `03_baseline_models.ipynb` | Seven simpler models to compare with |
+| `04_gaussian_process.ipynb` | The main model: tuning, calibration and saving |
+| `05_final_evaluation.ipynb` | Test scores, confusion matrix and confidence |
+
+## Results
+
+| Model | Cross-validation macro F1 | Test macro F1 | 95% interval on test |
+| --- | --- | --- | --- |
+| Decision tree | 0.548 | 0.604 | 0.52 to 0.64 |
+| Multinomial Naive Bayes | 0.626 | 0.615 | 0.57 to 0.69 |
+| Random forest | 0.686 | 0.740 | 0.65 to 0.77 |
+| XGBoost | 0.690 | 0.747 | 0.67 to 0.78 |
+| Logistic regression | 0.750 | 0.789 | 0.71 to 0.82 |
+| Linear SVM | 0.748 | 0.802 | 0.73 to 0.83 |
+| **Gaussian Process** | **0.756** | **0.817** | 0.75 to 0.84 |
+
+The lead over the linear SVM is small enough to be chance.
 
 ## Setup
 
@@ -28,3 +46,17 @@ jupyter notebook
 ```
 
 Then open the notebooks in number order.
+
+To predict one question with the saved model:
+
+```
+python -m models.predict "How many schools in Kandy do not have a science teacher?"
+```
+
+## References
+
+- C. E. Rasmussen and C. K. I. Williams, *Gaussian Processes for Machine Learning*, MIT Press, 2006.
+- C. Guo, G. Pleiss, Y. Sun and K. Q. Weinberger, "On Calibration of Modern Neural Networks", ICML 2017.
+- T. Chen and C. Guestrin, "XGBoost: A Scalable Tree Boosting System", KDD 2016.
+
+Parts of the code and text were written with the help of an AI assistant (Claude).
