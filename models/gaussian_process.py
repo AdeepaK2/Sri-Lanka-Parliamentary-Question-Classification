@@ -25,7 +25,11 @@ from sklearn.exceptions import ConvergenceWarning
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.utils.validation import check_is_fitted
 
-from preprocessing.features import build_vectorizer
+
+def build_vectorizer():
+    """TF-IDF of single words and word pairs. Numbers, stop words and very rare terms are dropped."""
+    return TfidfVectorizer(stop_words="english", token_pattern=r"(?u)\b[^\W\d_]{2,}\b", ngram_range=(1, 2),
+                           min_df=2, max_df=0.9, sublinear_tf=True)
 
 
 def build_char_vectorizer():
@@ -41,7 +45,7 @@ class GaussianProcessTextClassifier(ClassifierMixin, BaseEstimator):
     variance : how far the latent functions may move from zero
     length_scale : how quickly similarity fades as two questions differ
     char_weight : share of the kernel given to letter patterns, from 0 to 1
-    temperature : divides the class scores before softmax; train.py sets it to calibrate confidence
+    temperature : divides the class scores before softmax; notebook 04 sets it to calibrate confidence
     max_iter, tol : limits for the Newton steps of the Laplace approximation
     """
 
