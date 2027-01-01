@@ -14,6 +14,7 @@ Predicts which ministry area a Sri Lankan parliamentary question belongs to, usi
 | `data/` | The clean dataset, and the training and test sets |
 | `notebooks/` | One notebook for each step |
 | `models/` | The Gaussian Process code, the saved model, `predict.py` for the app, and all results |
+| `ui/` | The Streamlit demo app |
 | `reports/figures/` | Charts made by the notebooks |
 | `assets/` | Logo and banner |
 
@@ -55,6 +56,22 @@ To predict one question with the saved model:
 
 ```
 python -m models.predict "How many schools in Kandy do not have a science teacher?"
+```
+
+## Demo app
+
+```
+pip install -r ui/requirements.txt
+streamlit run ui/app.py
+```
+
+Type a question to see the three most likely ministry areas, how sure the model is, the words that mattered most, and similar past questions. The **About the model** page shows the test scores and limits.
+
+To test the app:
+
+```
+pip install pytest
+python -m pytest ui/test_app.py
 ```
 
 ## References

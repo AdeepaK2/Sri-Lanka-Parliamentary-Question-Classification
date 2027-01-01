@@ -31,4 +31,5 @@ warm_up()
 
 st.navigation([
     st.Page("predict_page.py", title="Predict", icon=":material/search:", default=True),
+    st.Page("model_page.py", title="About the model", icon=":material/bar_chart:"),
 ], position="top").run()
