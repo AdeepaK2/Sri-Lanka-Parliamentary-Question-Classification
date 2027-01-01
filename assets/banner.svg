@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="AskParliament LK: find the ministry area of a parliamentary question">
+  <rect width="1280" height="320" fill="#12305c"/>
+  <path d="M860 153 L880 163 L900 169 L920 173 L940 177 L960 181 L980 181 L1000 176 L1020 164 L1040 147 L1060 129 L1080 115 L1100 106 L1120 101 L1140 97 L1160 93 L1180 91 L1200 92 L1220 99 L1240 111 L1260 125 L1280 137 L1280 229 L1260 218 L1240 207 L1220 196 L1200 184 L1180 171 L1160 161 L1140 158 L1120 163 L1100 173 L1080 185 L1060 194 L1040 201 L1020 207 L1000 213 L980 220 L960 225 L940 226 L920 220 L900 207 L880 191 L860 177z" fill="#257de0" opacity="0.35"/>
+  <path d="M860 165 L880 177 L900 188 L920 196 L940 202 L960 203 L980 201 L1000 194 L1020 185 L1040 174 L1060 162 L1080 150 L1100 140 L1120 132 L1140 128 L1160 127 L1180 131 L1200 138 L1220 148 L1240 159 L1260 171 L1280 183" fill="none" stroke="#6db1ff" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#f47230"><circle cx="880" cy="180" r="6"/><circle cx="940" cy="197" r="6"/><circle cx="1000" cy="198" r="6"/><circle cx="1060" cy="156" r="6"/><circle cx="1120" cy="137" r="6"/></g>
+  <g transform="translate(50 60)">
+  <path d="M44 34h112a18 18 0 0 1 18 18v80a18 18 0 0 1-18 18H98l-30 26v-26H44a18 18 0 0 1-18-18V52a18 18 0 0 1 18-18z" fill="#ffffff"/>
+  <path d="M100 50l46 25v7H54v-7z" fill="#f47230"/>
+  <path d="M62 89h12v31H62zM83 89h12v31H83zM105 89h12v31h-12zM126 89h12v31h-12zM54 125h92v10H54z" fill="#257de0"/>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="265" y="150" font-size="62" font-weight="700">AskParliament LK</text>
+    <text x="268" y="198" font-size="25">Find the ministry area of a parliamentary question</text>
+    <text x="268" y="234" font-size="20" fill="#a9c9f2">Gaussian Process text classifier</text>
+  </g>
+</svg>
