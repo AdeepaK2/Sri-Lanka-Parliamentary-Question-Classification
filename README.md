@@ -1,3 +1,5 @@
+![AskParliament LK banner](assets/banner.svg)
+
 # AskParliament LK
 
 Predicts which ministry area a Sri Lankan parliamentary question belongs to, using a Gaussian Process classifier.
@@ -13,6 +15,7 @@ Predicts which ministry area a Sri Lankan parliamentary question belongs to, usi
 | `notebooks/` | One notebook for each step |
 | `models/` | The Gaussian Process code, the saved model, `predict.py` for the app, and all results |
 | `reports/figures/` | Charts made by the notebooks |
+| `assets/` | Logo and banner |
 
 ## Notebooks
 
@@ -23,6 +26,7 @@ Predicts which ministry area a Sri Lankan parliamentary question belongs to, usi
 | `03_baseline_models.ipynb` | Seven simpler models to compare with |
 | `04_gaussian_process.ipynb` | The main model: tuning, calibration and saving |
 | `05_final_evaluation.ipynb` | Test scores, confusion matrix and confidence |
+| `06_error_analysis.ipynb` | Why the model makes mistakes, and whether more data would help |
 
 ## Results
 

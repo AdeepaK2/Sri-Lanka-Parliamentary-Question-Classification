@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="AskParliament LK logo">
+  <rect width="200" height="200" rx="44" fill="#12305c"/>
+  <path d="M44 34h112a18 18 0 0 1 18 18v80a18 18 0 0 1-18 18H98l-30 26v-26H44a18 18 0 0 1-18-18V52a18 18 0 0 1 18-18z" fill="#ffffff"/>
+  <path d="M100 50l46 25v7H54v-7z" fill="#f47230"/>
+  <path d="M62 89h12v31H62zM83 89h12v31H83zM105 89h12v31h-12zM126 89h12v31h-12zM54 125h92v10H54z" fill="#257de0"/>
+</svg>
