@@ -101,4 +101,4 @@ askParliamentCollector({
     { query: 'legislatureNo=995&status=2', pages: 95, step: 1 },
     { query: 'legislatureNo=992', pages: 242, step: 3 },
   ],
-});
+}).catch((error) => console.error('Collection stopped:', error));
