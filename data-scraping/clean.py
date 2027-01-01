@@ -72,6 +72,12 @@ def choose_label(site_ministry, addressed_to, mapping):
     return "", "unmapped_ministry"
 
 
+def is_email(word):
+    """True for something@something.something"""
+    at = word.find("@", 1)
+    return at > 0 and word.find(".", at + 2, -1) > 0
+
+
 class LeakageCleaner:
     """Removes ministry names, people's names, formal wording and personal identifiers."""
 
@@ -84,7 +90,8 @@ class LeakageCleaner:
 
     def __call__(self, text):
         t = normalise(text)
-        t = re.sub(r"https?://\S+|\S+@\S+\.\S+", " ", t)
+        t = " ".join(" " if is_email(word) else word for word in t.split(" "))
+        t = re.sub(r"https?://\S+", " ", t)
         t = self.known.sub(" ", t)
         t = self.other.sub(" ", t)
         t = self.office.sub(" ", t)
@@ -103,9 +110,10 @@ class LeakageCleaner:
         t = re.sub(r"\b(will|is|was|has|does|did|can|whether|if|that) (?:he|she)\b", r"\1", t, flags=re.I)
         t = re.sub(r"\b(?:to )?(?:this|the) house\b", " ", t, flags=re.I)
         t = re.sub(r"[_*•·|]+|[—–―]+|\s-+(?=\s)", " ", t)
-        t = re.sub(r"\s+([,.;:?])", r"\1", t)
+        t = re.sub(r"\s+", " ", t)
+        t = re.sub(r" ([,.;:?])", r"\1", t)
         t = re.sub(r"([,.;:?])(?:\s*[,.;:?])+", r"\1", t)
-        return re.sub(r"\s+", " ", t).strip(" ,.;:-").lower()
+        return t.strip(" ,.;:-").lower()
 
 
 def english_share(text):

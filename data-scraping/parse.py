@@ -28,7 +28,7 @@ def parse_record(rec):
     boxes = soup.select(".container.white_box")
     head = boxes[0]
     h1 = squash(head.find("h1").get_text(" ")) if head.find("h1") else ""
-    m = re.match(r"(\S+/\d{4})\s*[:\-]\s*(.*)$", h1)
+    m = re.match(r"(\S+/\d{4}) ?[:\-] ?(.*)", h1)
     badges = [squash(b.get_text()) for b in head.select(".badge")]
     status = next((b for b in badges if b and not b.startswith("Date")), "Unknown")
 
