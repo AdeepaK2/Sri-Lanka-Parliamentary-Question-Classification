@@ -4,7 +4,7 @@
 
 Predicts which ministry area a Sri Lankan parliamentary question belongs to, using a Gaussian Process classifier.
 
-**Dataset:** [Sri Lankan Parliamentary Questions by Ministry Area](https://huggingface.co/datasets/kadeepa/sri-lanka-parliamentary-questions) on Hugging Face, with a data card. 3,359 questions in 11 ministry areas, collected from [parliament.lk](https://www.parliament.lk/en/business-of-parliament/parliamentary-questions).
+**Dataset:** [Sri Lankan Parliamentary Questions by Ministry Area](https://huggingface.co/datasets/kadeepa/sri-lanka-parliamentary-questions) on Hugging Face, with a data card. 3,359 questions in 11 ministry areas. I collected this dataset myself by scraping the source, [parliament.lk](https://www.parliament.lk/en/business-of-parliament/parliamentary-questions), then cleaned it and grouped the ministries into the 11 areas. The scripts are in `data-scraping/`.
 
 ## Project structure
 
@@ -80,4 +80,4 @@ python -m pytest ui/test_app.py
 - C. Guo, G. Pleiss, Y. Sun and K. Q. Weinberger, "On Calibration of Modern Neural Networks", ICML 2017.
 - T. Chen and C. Guestrin, "XGBoost: A Scalable Tree Boosting System", KDD 2016.
 
-Parts of the code and text were written with the help of an AI assistant (Claude).
+LLM support was used in this project for understanding the concepts, auto-completion, and writing parts of the code and text.
