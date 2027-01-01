@@ -1,0 +1,13 @@
+# Colours from assets/logo.svg. Streamlit Cloud reads this file from the repo root.
+[theme.light]
+primaryColor = "#257de0"
+textColor = "#12305c"
+secondaryBackgroundColor = "#eef4fc"
+
+[theme.dark]
+primaryColor = "#257de0"
+backgroundColor = "#0d1b30"
+secondaryBackgroundColor = "#172b4a"
+
+[browser]
+gatherUsageStats = false
