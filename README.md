@@ -30,6 +30,7 @@ Predicts which ministry area a Sri Lankan parliamentary question belongs to, usi
 | `04_gaussian_process.ipynb` | The main model: tuning, calibration and saving |
 | `05_final_evaluation.ipynb` | Test scores, confusion matrix and confidence |
 | `06_error_analysis.ipynb` | Why the model makes mistakes, and whether more data would help |
+| `07_shap_analysis.ipynb` | Which words drive each prediction, using SHAP |
 
 ## Results
 
@@ -81,5 +82,6 @@ python -m pytest ui/test_app.py
 - C. E. Rasmussen and C. K. I. Williams, *Gaussian Processes for Machine Learning*, MIT Press, 2006.
 - C. Guo, G. Pleiss, Y. Sun and K. Q. Weinberger, "On Calibration of Modern Neural Networks", ICML 2017.
 - T. Chen and C. Guestrin, "XGBoost: A Scalable Tree Boosting System", KDD 2016.
+- S. M. Lundberg and S.-I. Lee, "A Unified Approach to Interpreting Model Predictions", NeurIPS 2017.
 
 LLM support was used in this project for understanding the concepts, auto-completion, and writing parts of the code and text.
